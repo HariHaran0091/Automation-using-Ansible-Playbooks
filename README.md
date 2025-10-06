@@ -11,24 +11,6 @@ Ex: User A can arrange data in rows one by one
 This is where templating languages such as Json, Yaml come handy because they follow a standard, already defined and agreed. 
 Input is passed to Kubernetes and Ansible in Yaml Format.
 
-Q)Write about yourself in YAML format?
-rayeez.yaml:--
----
-name: 'Mohd Rayees'
-age: NA
-work: true
-Tasks: 
-  - LinkedIn psots
-  - Job at infy
-  - Exercise
-  - Riding
-address:
-  street: brtjyjhghthyj
-  city: abcdsojssk
-  state: AWSAZUREGCPORACLE
-  pincode: 34004qwr
-
-
 Ansible Playbook:
 A Ansible playbook is a list of plays.
 
